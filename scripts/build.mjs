@@ -1,0 +1,13 @@
+import {cp, mkdir, readFile, writeFile, rm} from 'node:fs/promises';
+await rm('dist',{recursive:true,force:true});
+await mkdir('dist/server',{recursive:true});
+await mkdir('dist/.openai',{recursive:true});
+await cp('web','dist/client',{recursive:true});
+await cp('server','dist/server',{recursive:true});
+const retail=await readFile('web/standardfenster/retail-prices.js','utf8');
+const catalog=await readFile('web/standardfenster/catalog-data.js','utf8');
+await writeFile('dist/server/catalog-runtime.js','const window = {};\n'+retail+'\n'+catalog+'\nexport default window.SimarCatalog;\n');
+await cp('.openai/hosting.json','dist/.openai/hosting.json');
+await cp('drizzle','dist/.openai/drizzle',{recursive:true});
+await writeFile('dist/server/wrangler.json',JSON.stringify({name:'simar-mg-haus',main:'index.js',compatibility_date:'2026-09-01',assets:{directory:'../client',binding:'ASSETS'}},null,2));
+console.log('Built storefront, private collection API and database migrations.');

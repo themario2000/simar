@@ -1,0 +1,1002 @@
+[
+  {
+    "file": "showroom-hero.webp",
+    "source": "SIMAR presentation",
+    "page": 25,
+    "image_ref": 639,
+    "width": 1577,
+    "height": 1063
+  },
+  {
+    "file": "futur70-wohnen.webp",
+    "source": "SIMAR presentation",
+    "page": 8,
+    "image_ref": 249,
+    "width": 844,
+    "height": 1063
+  },
+  {
+    "file": "klimalux-kueche.webp",
+    "source": "SIMAR presentation",
+    "page": 9,
+    "image_ref": 266,
+    "width": 844,
+    "height": 1063
+  },
+  {
+    "file": "klimalux-gold-wohnen.webp",
+    "source": "SIMAR presentation",
+    "page": 10,
+    "image_ref": 291,
+    "width": 845,
+    "height": 1064
+  },
+  {
+    "file": "nature-wohnen.webp",
+    "source": "SIMAR presentation",
+    "page": 12,
+    "image_ref": 334,
+    "width": 846,
+    "height": 1064
+  },
+  {
+    "file": "secur80-wohnen.webp",
+    "source": "SIMAR presentation",
+    "page": 17,
+    "image_ref": 512,
+    "width": 847,
+    "height": 1063
+  },
+  {
+    "file": "resin-shutter.webp",
+    "source": "SIMAR presentation",
+    "page": 23,
+    "image_ref": 633,
+    "width": 960,
+    "height": 764
+  },
+  {
+    "file": "lumina-fassade.webp",
+    "source": "SIMAR presentation",
+    "page": 24,
+    "image_ref": 636,
+    "width": 846,
+    "height": 1064
+  },
+  {
+    "file": "fibralux-terrasse.webp",
+    "source": "SIMAR presentation",
+    "page": 27,
+    "image_ref": 653,
+    "width": 846,
+    "height": 1063
+  },
+  {
+    "file": "klimalux-haustuer.webp",
+    "source": "SIMAR presentation",
+    "page": 32,
+    "image_ref": 789,
+    "width": 846,
+    "height": 1063
+  },
+  {
+    "file": "klimablind-eingang.webp",
+    "source": "SIMAR presentation",
+    "page": 33,
+    "image_ref": 805,
+    "width": 844,
+    "height": 1064
+  },
+  {
+    "file": "nature-fenster.webp",
+    "source": "Original detailed SIMAR catalog",
+    "page": 36,
+    "image_ref": 359,
+    "width": 539,
+    "height": 660
+  },
+  {
+    "file": "fibralux-profil.webp",
+    "source": "Original detailed SIMAR catalog",
+    "page": 68,
+    "image_ref": 613,
+    "width": 507,
+    "height": 669
+  },
+  {
+    "product": "Tür Futur70",
+    "page": 31,
+    "file": "futur70-haustuer-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      766,
+      768,
+      770,
+      772
+    ],
+    "pdf_bounds_pt": [
+      45.444,
+      81.78,
+      196.426,
+      279.211
+    ],
+    "width": 315,
+    "height": 412,
+    "bytes": 6196,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "Tür Futur70",
+    "page": 31,
+    "file": "futur70-haustuer.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      774,
+      776,
+      778,
+      780,
+      782
+    ],
+    "pdf_bounds_pt": [
+      393.791,
+      42.492,
+      800.334,
+      552.963
+    ],
+    "width": 797,
+    "height": 1000,
+    "bytes": 76652
+  },
+  {
+    "product": "Futur 70",
+    "page": 8,
+    "file": "futur70-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      241,
+      243,
+      245,
+      247
+    ],
+    "pdf_bounds_pt": [
+      42.335,
+      85.6,
+      196.452,
+      283.066
+    ],
+    "width": 322,
+    "height": 412,
+    "bytes": 6188,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "Ibrida",
+    "page": 19,
+    "file": "ibrida-balkon.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      554,
+      556,
+      558,
+      560,
+      562
+    ],
+    "pdf_bounds_pt": [
+      393.923,
+      42.41,
+      799.537,
+      552.759
+    ],
+    "width": 795,
+    "height": 1000,
+    "bytes": 55606
+  },
+  {
+    "product": "Ibrida",
+    "page": 19,
+    "file": "ibrida-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      564,
+      566
+    ],
+    "pdf_bounds_pt": [
+      42.385,
+      85.718,
+      196.404,
+      282.924
+    ],
+    "width": 321,
+    "height": 412,
+    "bytes": 7680,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "Illumia Evo",
+    "page": 16,
+    "file": "illumia-evo-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      483,
+      485,
+      487
+    ],
+    "pdf_bounds_pt": [
+      42.286,
+      78.315,
+      167.761,
+      290.736
+    ],
+    "width": 262,
+    "height": 443,
+    "bytes": 7410,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "Illumia Evo",
+    "page": 16,
+    "file": "illumia-evo-symmetrisch.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      499,
+      501,
+      503
+    ],
+    "pdf_bounds_pt": [
+      356.596,
+      43.179,
+      573.138,
+      374.015
+    ],
+    "width": 451,
+    "height": 689,
+    "bytes": 38918,
+    "note": "Symmetric central meeting-stile application image. The page callout leader and label were excluded by extracting only the embedded source image tiles."
+  },
+  {
+    "product": "Schiebeelement",
+    "page": 29,
+    "file": "inline-schiebeelement-schienen.webp",
+    "kind": "photo",
+    "role": "detail",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      724,
+      726,
+      728,
+      730,
+      732,
+      734,
+      736,
+      738,
+      740
+    ],
+    "pdf_bounds_pt": [
+      380.481,
+      318.688,
+      564.297,
+      524.032
+    ],
+    "width": 384,
+    "height": 429,
+    "bytes": 23346
+  },
+  {
+    "product": "Schiebeelement",
+    "page": 29,
+    "file": "inline-schiebeelement.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      710,
+      712,
+      714,
+      716,
+      718,
+      720,
+      722
+    ],
+    "pdf_bounds_pt": [
+      380.486,
+      48.123,
+      831.273,
+      314.09
+    ],
+    "width": 940,
+    "height": 555,
+    "bytes": 19628
+  },
+  {
+    "product": "KlimaGlass",
+    "page": 13,
+    "file": "klimaglass-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      380,
+      382,
+      384,
+      386
+    ],
+    "pdf_bounds_pt": [
+      44.598,
+      68.557,
+      196.492,
+      266.038
+    ],
+    "width": 317,
+    "height": 412,
+    "bytes": 7410,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "KlimaGlass",
+    "page": 13,
+    "file": "klimaglass-wohnen.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      388,
+      390,
+      392,
+      394,
+      396,
+      398,
+      400,
+      402,
+      404,
+      406
+    ],
+    "pdf_bounds_pt": [
+      393.928,
+      42.489,
+      800.197,
+      551.588
+    ],
+    "width": 799,
+    "height": 1000,
+    "bytes": 68368
+  },
+  {
+    "product": "KlimaLux ALU",
+    "page": 11,
+    "file": "klimalux-alu-fassade.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      313,
+      315,
+      317,
+      319,
+      321,
+      323
+    ],
+    "pdf_bounds_pt": [
+      393.873,
+      42.336,
+      800.289,
+      552.969
+    ],
+    "width": 796,
+    "height": 1000,
+    "bytes": 166718
+  },
+  {
+    "product": "KlimaLux ALU",
+    "page": 11,
+    "file": "klimalux-alu-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      305,
+      307,
+      309,
+      311
+    ],
+    "pdf_bounds_pt": [
+      46.25,
+      85.633,
+      192.538,
+      283.05
+    ],
+    "width": 305,
+    "height": 412,
+    "bytes": 6818,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "Tür KlimaLux",
+    "page": 32,
+    "file": "klimalux-haustuer-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      791,
+      794,
+      796,
+      798
+    ],
+    "pdf_bounds_pt": [
+      42.794,
+      85.603,
+      196.451,
+      283.11
+    ],
+    "width": 320,
+    "height": 412,
+    "bytes": 5902,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "KlimaLux",
+    "page": 9,
+    "file": "klimalux-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      258,
+      260,
+      262,
+      264
+    ],
+    "pdf_bounds_pt": [
+      43.037,
+      85.625,
+      196.499,
+      283.042
+    ],
+    "width": 320,
+    "height": 412,
+    "bytes": 6592,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "KlimaTek ALU",
+    "page": 15,
+    "file": "klimatek-alu-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      450,
+      452,
+      454,
+      456
+    ],
+    "pdf_bounds_pt": [
+      42.343,
+      67.178,
+      196.499,
+      264.672
+    ],
+    "width": 322,
+    "height": 413,
+    "bytes": 7486,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "KlimaTek ALU",
+    "page": 15,
+    "file": "klimatek-alu-wohnen.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      466,
+      468,
+      470,
+      472,
+      474,
+      476,
+      478,
+      480
+    ],
+    "pdf_bounds_pt": [
+      393.857,
+      42.377,
+      795.523,
+      552.806
+    ],
+    "width": 787,
+    "height": 1000,
+    "bytes": 37426
+  },
+  {
+    "product": "KlimaTek",
+    "page": 14,
+    "file": "klimatek-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      423,
+      425,
+      427,
+      429
+    ],
+    "pdf_bounds_pt": [
+      42.372,
+      67.17,
+      196.432,
+      264.664
+    ],
+    "width": 322,
+    "height": 413,
+    "bytes": 7252,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "KlimaTek",
+    "page": 14,
+    "file": "klimatek-wohnen.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      431,
+      433,
+      435,
+      437,
+      439,
+      441
+    ],
+    "pdf_bounds_pt": [
+      394.016,
+      42.435,
+      799.598,
+      552.922
+    ],
+    "width": 795,
+    "height": 1000,
+    "bytes": 54782
+  },
+  {
+    "product": "Klimeco 70",
+    "page": 18,
+    "file": "klimeco70-profil.webp",
+    "kind": "profile",
+    "role": "profile",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      539,
+      243,
+      541,
+      543
+    ],
+    "pdf_bounds_pt": [
+      42.319,
+      85.606,
+      196.461,
+      283.051
+    ],
+    "width": 322,
+    "height": 412,
+    "bytes": 6420,
+    "note": "Original manufacturer profile section illustration. It is a technical/product rendering, not a photograph."
+  },
+  {
+    "product": "Klimeco 70",
+    "page": 18,
+    "file": "klimeco70-wohnen.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      521,
+      523,
+      525,
+      527,
+      529,
+      531,
+      533,
+      535,
+      537
+    ],
+    "pdf_bounds_pt": [
+      393.921,
+      42.514,
+      800.22,
+      552.84
+    ],
+    "width": 797,
+    "height": 1000,
+    "bytes": 38492
+  },
+  {
+    "product": "Parallel Schiebe Kipp",
+    "page": 28,
+    "file": "parallel-schiebe-kipp-detail.webp",
+    "kind": "photo",
+    "role": "detail",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster image",
+    "xrefs": [
+      707
+    ],
+    "pdf_bounds_pt": [
+      651.914,
+      391.101,
+      841.997,
+      595.335
+    ],
+    "width": 396,
+    "height": 426,
+    "bytes": 28688
+  },
+  {
+    "product": "Parallel Schiebe Kipp",
+    "page": 28,
+    "file": "parallel-schiebe-kipp-kueche.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      693,
+      695,
+      697,
+      699,
+      701,
+      703,
+      705
+    ],
+    "pdf_bounds_pt": [
+      356.309,
+      92.076,
+      842.06,
+      502.492
+    ],
+    "width": 1000,
+    "height": 845,
+    "bytes": 77290,
+    "note": "Original main application image without the inset detail overlaid on the PDF page."
+  },
+  {
+    "product": "RESIN",
+    "page": 22,
+    "file": "resin-fensterladen.webp",
+    "kind": "illustration",
+    "role": "primary",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster image",
+    "xrefs": [
+      586
+    ],
+    "pdf_bounds_pt": [
+      515.792,
+      48.331,
+      800.238,
+      552.846
+    ],
+    "width": 564,
+    "height": 1000,
+    "bytes": 67072,
+    "note": "Original application image without the green product illustration or callout overlays placed over it in the PDF."
+  },
+  {
+    "product": "RESIN",
+    "page": 22,
+    "file": "resin-modell.webp",
+    "kind": "illustration",
+    "role": "product",
+    "source": "SIMAR-Katalog-DE.pdf",
+    "provenance": "Original embedded raster tiles reassembled with their PDF placement transforms, including source mirroring; no text or callouts included",
+    "xrefs": [
+      588,
+      590,
+      592,
+      594,
+      596,
+      598,
+      600,
+      602,
+      604,
+      606,
+      608
+    ],
+    "pdf_bounds_pt": [
+      389.685,
+      171.647,
+      555.836,
+      450.361
+    ],
+    "width": 347,
+    "height": 582,
+    "bytes": 19366,
+    "note": "Green louvered shutter product illustration on the original wall-texture background."
+  },
+  {
+    "file": "schwingfenster-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 64,
+    "image_ref": 605,
+    "width": 775,
+    "height": 1162
+  },
+  {
+    "file": "hebe-schiebe-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 72,
+    "image_ref": 679,
+    "width": 373,
+    "height": 896
+  },
+  {
+    "file": "persiana-klas-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 108,
+    "image_ref": 1534,
+    "width": 689,
+    "height": 472
+  },
+  {
+    "file": "scurone-klas-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 109,
+    "image_ref": 1541,
+    "width": 600,
+    "height": 785
+  },
+  {
+    "file": "cassonetto-bora-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 110,
+    "image_ref": 1548,
+    "width": 314,
+    "height": 314
+  },
+  {
+    "file": "cassonetto-monoblocco-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 110,
+    "image_ref": 1552,
+    "width": 319,
+    "height": 442
+  },
+  {
+    "file": "cassonetto-rinnovazione-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 110,
+    "image_ref": 1553,
+    "width": 311,
+    "height": 493
+  },
+  {
+    "file": "cassonetto-prefabbricato-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 110,
+    "image_ref": 1549,
+    "width": 320,
+    "height": 316
+  },
+  {
+    "file": "veneziane-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 111,
+    "image_ref": 1559,
+    "width": 849,
+    "height": 590
+  },
+  {
+    "file": "plissee-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 111,
+    "image_ref": 1563,
+    "width": 614,
+    "height": 856
+  },
+  {
+    "file": "scurini-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 112,
+    "image_ref": 1576,
+    "width": 476,
+    "height": 647
+  },
+  {
+    "file": "tuerfuellungen-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 93,
+    "image_ref": 913,
+    "width": 1009,
+    "height": 664
+  },
+  {
+    "file": "sonderformen-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 116,
+    "image_ref": 1606,
+    "width": 613,
+    "height": 927
+  },
+  {
+    "file": "griffe-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 126,
+    "image_ref": 1746,
+    "width": 124,
+    "height": 302
+  },
+  {
+    "file": "beschlaege-original.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 127,
+    "image_ref": 1771,
+    "width": 501,
+    "height": 364
+  },
+  {
+    "file": "katalog-it-seite-64.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 64,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-65.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 65,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-72.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 72,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-73.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 73,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-93.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 93,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-94.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 94,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-95.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 95,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-96.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 96,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-97.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 97,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-98.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 98,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-99.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 99,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-108.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 108,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-109.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 109,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-110.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 110,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-111.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 111,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-112.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 112,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-113.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 113,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-116.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 116,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-117.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 117,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-125.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 125,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-126.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 126,
+    "type": "original_page_render"
+  },
+  {
+    "file": "katalog-it-seite-127.webp",
+    "source": "03-202412-SIMAR-Catalogo-Generale-IT-v01.pdf",
+    "pdf_page": 127,
+    "type": "original_page_render"
+  }
+]

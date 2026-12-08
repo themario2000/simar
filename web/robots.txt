@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://simar-mg-haus-deutschland.yfxtyw6n88.chatgpt.site/sitemap.xml
